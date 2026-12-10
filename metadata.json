@@ -1,0 +1,6 @@
+{
+  "name": "StudyVerse",
+  "description": "AI-powered study companion with smart notes, study planner, Pomodoro timer, interactive quizzes, PDF insights, gamification, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

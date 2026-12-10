@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="study_docs" path="study_docs/" />
+    <cache-path name="exported_pdfs" path="exported_pdfs/" />
+</paths>
